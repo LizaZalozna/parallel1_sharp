@@ -1,0 +1,15 @@
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/bin/Debug/net9.0/Parallel1Sharp
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/bin/Debug/net9.0/Parallel1Sharp.deps.json
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/bin/Debug/net9.0/Parallel1Sharp.runtimeconfig.json
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/bin/Debug/net9.0/Parallel1Sharp.dll
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/bin/Debug/net9.0/Parallel1Sharp.pdb
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/Parallel1Sharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/Parallel1Sharp.AssemblyInfoInputs.cache
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/Parallel1Sharp.AssemblyInfo.cs
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/Parallel1Sharp.csproj.CoreCompileInputs.cache
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/Parallel1Sharp.sourcelink.json
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/Parallel1Sharp.dll
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/refint/Parallel1Sharp.dll
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/Parallel1Sharp.pdb
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/Parallel1Sharp.genruntimeconfig.cache
+/Users/lizazalozna/RiderProjects/Parallel1Sharp/Parallel1Sharp/obj/Debug/net9.0/ref/Parallel1Sharp.dll
